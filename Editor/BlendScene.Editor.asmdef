@@ -1,0 +1,14 @@
+{
+    "name": "BlendScene.Editor",
+    "rootNamespace": "BlendScene.Editor",
+    "references": [
+        "BlendScene.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": true,
+    "noEngineReferences": false
+}

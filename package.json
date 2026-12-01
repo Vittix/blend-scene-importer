@@ -1,0 +1,27 @@
+{
+  "name": "com.blendscene.importer",
+  "displayName": "Blend Scene Importer",
+  "version": "1.4.0",
+  "unity": "2022.3",
+  "description": "Imports Blender (.blend) scenes directly and exports Unity scenes to .blend / FBX with instancing preserved: evaluated modifiers and Geometry Nodes, instances, lights, cameras, splines, Principled materials with textures, custom properties. Geometry Nodes inputs can be edited from the Unity inspector. Requires Blender 4.3+ (5.3 recommended) installed on the machine.",
+  "keywords": [
+    "blender",
+    "blend",
+    "importer",
+    "geometry nodes",
+    "pipeline"
+  ],
+  "dependencies": {
+    "com.unity.mathematics": "1.2.6"
+  },
+  "author": {
+    "name": "Vittorio Messina",
+    "url": "https://github.com/Vittix"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vittix/blend-scene-importer.git"
+  },
+  "documentationUrl": "https://github.com/Vittix/blend-scene-importer#readme",
+  "changelogUrl": "https://github.com/Vittix/blend-scene-importer/blob/main/CHANGELOG.md"
+}

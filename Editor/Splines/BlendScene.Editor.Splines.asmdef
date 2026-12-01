@@ -1,0 +1,27 @@
+{
+    "name": "BlendScene.Editor.Splines",
+    "rootNamespace": "BlendScene.Editor",
+    "references": [
+        "BlendScene.Editor",
+        "BlendScene.Runtime",
+        "Unity.Splines",
+        "Unity.Mathematics"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": false,
+    "defineConstraints": [
+        "BLENDSCENE_SPLINES"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.splines",
+            "expression": "2.0.0",
+            "define": "BLENDSCENE_SPLINES"
+        }
+    ],
+    "noEngineReferences": false
+}
